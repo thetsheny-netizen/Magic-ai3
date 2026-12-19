@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "MAGIC AI",
+    "slug": "magic-ai",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#080808"
+    },
+    "android": {
+      "package": "com.magicai.personal",
+      "versionCode": 4,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#080808"
+      }
+    }
+  }
+}
